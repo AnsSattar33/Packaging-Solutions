@@ -1,0 +1,26 @@
+import Link from "next/link"
+
+import { Container } from "@/components/layout/container"
+import { Button } from "@/components/ui/button"
+
+export default function LoginPage() {
+  return (
+    <div className="min-h-svh bg-muted/30 py-16">
+      <Container className="max-w-md space-y-6 rounded-2xl border border-border bg-card p-8 shadow-sm">
+        <div>
+          <h1 className="text-xl font-semibold tracking-tight">Log in</h1>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Auth UI will live in the{" "}
+            <code className="rounded bg-muted px-1 py-0.5 font-mono text-xs">
+              features/auth
+            </code>{" "}
+            module.
+          </p>
+        </div>
+        <Button asChild variant="outline" className="w-full">
+          <Link href="/">Back to home</Link>
+        </Button>
+      </Container>
+    </div>
+  )
+}
